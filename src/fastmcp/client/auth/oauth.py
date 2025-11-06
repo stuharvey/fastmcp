@@ -183,7 +183,7 @@ class OAuth(OAuthClientProvider):
             redirect_uris=[AnyHttpUrl(redirect_uri)],
             grant_types=["authorization_code", "refresh_token"],
             response_types=["code"],
-            # token_endpoint_auth_method="client_secret_post",
+            token_endpoint_auth_method="client_secret_basic",
             scope=scopes_str,
             **(additional_client_metadata or {}),
         )
